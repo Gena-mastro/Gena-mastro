@@ -26,4 +26,4 @@ Sitio de captación y CRM para una agencia creativa, en uso por la agencia.
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/genaro-mastromatteo-5924141b7) · mastromatteogenaro@gmail.com
+📫 · mastromatteogenaro@gmail.com
